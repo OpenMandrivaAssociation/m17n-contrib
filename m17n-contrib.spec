@@ -1,6 +1,6 @@
 %define __noautoreq '.*/bin/awk|.*/bin/gawk'
 %define version	1.1.14
-%define release	1
+%define release	2
 
 %define m17n_db_version 1.5.0
 
@@ -10,7 +10,7 @@ Version:   %{version}
 Release:   %{release}
 Group:     System/Internationalization
 License:   LGPLv2+
-URL:       https://www.m17n.org/m17n-lib-en/
+URL:       https://savannah.nongnu.org/projects/m17n
 Source0:   http://www.m17n.org/m17n-lib-download/%{name}-%{version}.tar.gz
 Requires:        m17n-db >= %{m17n_db_version}
 BuildRequires:	autoconf
